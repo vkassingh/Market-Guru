@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "TradingEduExpo",
+    "name": "Market Guru",
     "slug": "TradingEduExpo",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -10,20 +10,41 @@
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#0D1117"
     },
     "ios": {
       "supportsTablet": true
     },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/icon.png",
+          "color": "#0D1117",
+          "sounds": []
+        }
+      ]
+    ],
     "android": {
+      "package": "com.marketguru",
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
+        "backgroundColor": "#0D1117"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "permissions": [
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        "android.permission.VIBRATE",
+        "android.permission.POST_NOTIFICATIONS"
+      ]
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "af23bb1c-9766-4ed1-91c5-d64b04c32cbc"
+      }
     }
   }
 }
